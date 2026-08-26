@@ -11,7 +11,10 @@ from sqlalchemy import (
     ForeignKey
 )
 from sqlalchemy.orm import relationship
-from backend.database import Base
+try:
+    from database import Base
+except ImportError:
+    from backend.database import Base
 
 def generate_uuid() -> str:
     return str(uuid.uuid4())
