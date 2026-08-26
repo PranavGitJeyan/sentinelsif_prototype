@@ -24,6 +24,7 @@ def utc_now() -> datetime:
 
 class User(Base):
     __tablename__ = "users"
+    __table_args__ = {"extend_existing": True}
 
     id = Column(String(36), primary_key=True, default=generate_uuid)
     email = Column(String(255), unique=True, index=True, nullable=False)
@@ -37,6 +38,7 @@ class User(Base):
 
 class Report(Base):
     __tablename__ = "reports"
+    __table_args__ = {"extend_existing": True}
 
     id = Column(String(36), primary_key=True, default=generate_uuid)
     raw_text = Column(Text, nullable=False)
@@ -54,6 +56,7 @@ class Report(Base):
 
 class ExtractedResult(Base):
     __tablename__ = "extracted_results"
+    __table_args__ = {"extend_existing": True}
 
     id = Column(String(36), primary_key=True, default=generate_uuid)
     report_id = Column(String(36), ForeignKey("reports.id"), nullable=False, unique=True, index=True)
@@ -84,6 +87,7 @@ class ExtractedResult(Base):
 
 class FeedbackLog(Base):
     __tablename__ = "feedback_log"
+    __table_args__ = {"extend_existing": True}
 
     id = Column(String(36), primary_key=True, default=generate_uuid)
     report_id = Column(String(36), ForeignKey("reports.id"), nullable=False, index=True)
@@ -104,6 +108,7 @@ class FeedbackLog(Base):
 
 class EmbeddingRecord(Base):
     __tablename__ = "embeddings"
+    __table_args__ = {"extend_existing": True}
 
     id = Column(String(36), primary_key=True, default=generate_uuid)
     report_id = Column(String(36), ForeignKey("reports.id"), nullable=False, unique=True, index=True)
@@ -121,6 +126,7 @@ class EmbeddingRecord(Base):
 
 class DatasetRecord(Base):
     __tablename__ = "datasets"
+    __table_args__ = {"extend_existing": True}
 
     id = Column(String(36), primary_key=True, default=generate_uuid)
     dataset_id = Column(String(100), unique=True, index=True, nullable=False)
@@ -137,6 +143,7 @@ class DatasetRecord(Base):
 
 class ModelVersion(Base):
     __tablename__ = "model_versions"
+    __table_args__ = {"extend_existing": True}
 
     id = Column(String(36), primary_key=True, default=generate_uuid)
     model_name = Column(String(255), nullable=False)
@@ -152,6 +159,7 @@ class ModelVersion(Base):
 
 class AuditEvent(Base):
     __tablename__ = "audit_events"
+    __table_args__ = {"extend_existing": True}
 
     id = Column(String(36), primary_key=True, default=generate_uuid)
     user_id = Column(String(36), nullable=True)
@@ -159,4 +167,4 @@ class AuditEvent(Base):
     resource_type = Column(String(100), nullable=False)
     resource_id = Column(String(100), nullable=True)
     details_json = Column(Text, default="{}", nullable=False)
-    created_at = Column(DateTime, default=utc_now, nullable=False)
+    timestamp = Column(DateTime, default=utc_now, nullable=False)

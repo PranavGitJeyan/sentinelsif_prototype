@@ -39,11 +39,11 @@ AsyncSessionLocal = async_sessionmaker(
 
 Base = declarative_base()
 
-# Sync Base into sys.modules to prevent duplicate declarative metadata instances
-if "database" in sys.modules:
-    sys.modules["database"].Base = Base
-if "backend.database" in sys.modules:
-    sys.modules["backend.database"].Base = Base
+# Sync Base and module references across both import paths
+if "backend.database" in sys.modules and "database" not in sys.modules:
+    sys.modules["database"] = sys.modules["backend.database"]
+elif "database" in sys.modules and "backend.database" not in sys.modules:
+    sys.modules["backend.database"] = sys.modules["database"]
 
 async def get_db():
     """FastAPI async dependency yielding database session."""
@@ -55,11 +55,17 @@ async def get_db():
 
 async def init_db():
     """Initializes database schema and automatically creates all tables."""
-    try:
-        from models import Base as ModelBase
-    except ImportError:
-        from backend.models import Base as ModelBase
-    
-    target_base = ModelBase if ModelBase.metadata.tables else Base
+    # Ensure models are loaded into Base metadata
+    if "backend.models" not in sys.modules and "models" not in sys.modules:
+        try:
+            import backend.models as _m
+            sys.modules["models"] = _m
+        except ImportError:
+            try:
+                import models as _m
+                sys.modules["backend.models"] = _m
+            except ImportError:
+                pass
+
     async with engine.begin() as conn:
-        await conn.run_sync(target_base.metadata.create_all)
+        await conn.run_sync(Base.metadata.create_all)
