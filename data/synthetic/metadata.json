@@ -1,0 +1,27 @@
+{
+  "dataset_id": "synthetic_oil_gas_v1",
+  "dataset_name": "Synthetic Indian Upstream Oil & Gas SIF Scenarios",
+  "company": "Oil India Limited context",
+  "country": "India",
+  "sector": "Oil and Gas",
+  "source_url": "Hand-crafted for Smart India Hackathon PS 165",
+  "source_type": "synthetic",
+  "source_license": "CC-BY-4.0",
+  "label_origin": "HSE Domain Expert & EEI SIF Rubric Aligned",
+  "version": "1.0.0",
+  "created_at": "2026-08-26T08:43:37.605424Z",
+  "row_count": 12,
+  "original_columns": [
+    "incident_id",
+    "incident_text",
+    "source_type",
+    "country",
+    "company_context",
+    "sector",
+    "incident_type",
+    "expected_sif_potential",
+    "expected_iogp_rules",
+    "rationale"
+  ],
+  "notes": "SYNTHETIC DEMONSTRATION DATA ONLY. Realistic upstream oilfield operational scenarios created with authentic Indian oil & gas terminology (PTW, LOTO, BOP, jugaad, bleed-off, manifold, derrick, etc.) to evaluate domain adaptation and jargon normalization. NOT ACTUAL OIL INDIA INCIDENT DATA."
+}

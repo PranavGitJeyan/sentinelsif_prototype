@@ -1,0 +1,17 @@
+{
+  "dataset_id": "oil_india_real_v1",
+  "dataset_name": "Oil India Limited Official HSE Incident Dataset",
+  "company": "Oil India Limited",
+  "country": "India",
+  "sector": "Oil and Gas (Upstream & Midstream)",
+  "source_url": "Internal OIL HSE Repository",
+  "source_type": "authorised_enterprise",
+  "source_license": "Confidential / Proprietary",
+  "label_origin": "OIL HSE Officer Audited",
+  "version": "0.0.0",
+  "status": "not_supplied",
+  "created_at": "2026-08-26T08:43:37.572549Z",
+  "row_count": 0,
+  "original_columns": [],
+  "notes": "No proprietary Oil India Limited incident dataset has been supplied locally. In accordance with SIH Problem Statement 165 safety and data honesty rules, no real records are fabricated under this directory."
+}

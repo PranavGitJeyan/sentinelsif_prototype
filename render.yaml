@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: sentinelsif-api
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: "pip install -r requirements.txt && python backend/bootstrap_admin.py"
+    startCommand: "uvicorn backend.main:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.0
+      - key: DATABASE_URL
+        sync: false
+        # Can connect to Supabase PostgreSQL or default to SQLite
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: "https://sentinelsif.vercel.app,http://localhost:5173"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "60"

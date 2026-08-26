@@ -1,0 +1,41 @@
+{
+  "model_name": "brazil_india_combined",
+  "version": "1.0.0",
+  "dataset_ids": [
+    "brazil_proxy_v1",
+    "synthetic_oil_gas_v1"
+  ],
+  "model_type": "TF-IDF + Balanced Logistic Regression",
+  "hyperparameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 5000,
+    "C": 1.0,
+    "random_seed": 42
+  },
+  "metrics": {
+    "macro_f1": 0.7114,
+    "sif_recall": 0.7027,
+    "nonsif_precision": 0.7708,
+    "test_sample_size": 88,
+    "train_sample_size": 349,
+    "confusion_matrix": [
+      [
+        26,
+        11
+      ],
+      [
+        14,
+        37
+      ]
+    ],
+    "classes": [
+      "SIF-potential",
+      "Non-SIF-potential"
+    ]
+  },
+  "trained_at": "2026-08-26T08:48:27.229109+00:00",
+  "notes": "Trained on explicit datasets: ['brazil_proxy_v1', 'synthetic_oil_gas_v1']. Provenance preserved."
+}

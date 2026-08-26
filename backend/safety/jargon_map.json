@@ -1,0 +1,194 @@
+{
+  "PTW": {
+    "normalized": "Permit to Work",
+    "category": "Safety Management System",
+    "definition": "Formal documented system used to control high-risk work activities.",
+    "sif_relevance": "Medium"
+  },
+  "LOTO": {
+    "normalized": "Lockout Tagout",
+    "category": "Energy Isolation",
+    "definition": "Physical isolation and locking of hazardous energy sources prior to intervention.",
+    "sif_relevance": "High"
+  },
+  "BOP": {
+    "normalized": "Blowout Preventer",
+    "category": "Well Control Barrier",
+    "definition": "High-pressure safety valve stack sealing wellbore during drilling or workover.",
+    "sif_relevance": "Critical"
+  },
+  "jugaad": {
+    "normalized": "temporary makeshift workaround",
+    "category": "Uncontrolled Barrier Modification",
+    "definition": "Substandard, uncertified improvisational repair or equipment modification.",
+    "sif_relevance": "High"
+  },
+  "bleed-off": {
+    "normalized": "depressurization and fluid venting",
+    "category": "Energy Isolation",
+    "definition": "Controlled release of trapped pressure from lines, vessels, or manifolds.",
+    "sif_relevance": "High"
+  },
+  "bleed off": {
+    "normalized": "depressurization and fluid venting",
+    "category": "Energy Isolation",
+    "definition": "Controlled release of trapped pressure from lines, vessels, or manifolds.",
+    "sif_relevance": "High"
+  },
+  "flange": {
+    "normalized": "pipe flange connection",
+    "category": "Pressurized Piping",
+    "definition": "Bolted piping joint carrying process fluids or gases under pressure.",
+    "sif_relevance": "High"
+  },
+  "flange opening": {
+    "normalized": "line breaking and flange separation",
+    "category": "Line Breaking / Energy Isolation",
+    "definition": "Breaking containment of a piping system requiring verified zero energy.",
+    "sif_relevance": "Critical"
+  },
+  "manifold": {
+    "normalized": "fluid distribution manifold",
+    "category": "Pressurized Systems",
+    "definition": "Interconnected valve and piping assembly directing high-pressure flow streams.",
+    "sif_relevance": "High"
+  },
+  "wellhead": {
+    "normalized": "surface wellhead Christmas tree",
+    "category": "Well Control",
+    "definition": "Surface pressure containment barrier on producing or drilling oil/gas wells.",
+    "sif_relevance": "Critical"
+  },
+  "derrick": {
+    "normalized": "drilling rig derrick mast",
+    "category": "Work at Height / Structural",
+    "definition": "Elevated tower structure supporting the drill string and crown block.",
+    "sif_relevance": "High"
+  },
+  "rig floor": {
+    "normalized": "drilling rig drill floor",
+    "category": "Operational Area",
+    "definition": "High-activity deck where rotary drilling, tripping, and casing operations occur.",
+    "sif_relevance": "High"
+  },
+  "mud pump": {
+    "normalized": "high pressure drilling fluid pump",
+    "category": "Pressurized Mechanical",
+    "definition": "Reciprocating positive-displacement pump circulating drilling mud at 3000-5000 PSI.",
+    "sif_relevance": "High"
+  },
+  "kill line": {
+    "normalized": "high pressure well kill line",
+    "category": "Well Control",
+    "definition": "High-pressure line used to pump heavy kill mud into the wellbore.",
+    "sif_relevance": "Critical"
+  },
+  "choke line": {
+    "normalized": "high pressure choke manifold line",
+    "category": "Well Control",
+    "definition": "High-pressure line conveying well fluids to the choke manifold during a kick.",
+    "sif_relevance": "Critical"
+  },
+  "pressure line": {
+    "normalized": "high pressure fluid or gas piping",
+    "category": "Energy Isolation / Line of Fire",
+    "definition": "Tubing or piping conveying fluids under operating pressure.",
+    "sif_relevance": "High"
+  },
+  "gas test": {
+    "normalized": "atmospheric gas detection testing",
+    "category": "Atmospheric Control",
+    "definition": "Verification of oxygen levels, toxic gases (H2S), and lower explosive limit (LEL).",
+    "sif_relevance": "Critical"
+  },
+  "zero energy": {
+    "normalized": "zero energy state verification",
+    "category": "Energy Isolation",
+    "definition": "Physical verification that all residual, hydraulic, thermal, or electrical energy is dissipating.",
+    "sif_relevance": "Critical"
+  },
+  "line of fire": {
+    "normalized": "hazardous line of fire exposure trajectory",
+    "category": "Worker Exposure",
+    "definition": "Zone directly in path of potential stored energy release, dropped object, or moving vehicle.",
+    "sif_relevance": "Critical"
+  },
+  "scaffold": {
+    "normalized": "temporary work scaffolding structure",
+    "category": "Work at Height",
+    "definition": "Elevated temporary platform requiring certified erection, tagging, and toe-boards.",
+    "sif_relevance": "High"
+  },
+  "crane shift": {
+    "normalized": "crane movement and slewing operation",
+    "category": "Safe Mechanical Lifting",
+    "definition": "Dynamic swing, boom adjustment, or travel of mobile or pedestal crane.",
+    "sif_relevance": "High"
+  },
+  "suspended load": {
+    "normalized": "overhead suspended crane load",
+    "category": "Safe Mechanical Lifting / Line of Fire",
+    "definition": "Any lifted object or equipment suspended in air by slings, hoist, or crane.",
+    "sif_relevance": "Critical"
+  },
+  "hot work": {
+    "normalized": "welding, cutting, grinding spark-producing work",
+    "category": "Hot Work",
+    "definition": "Any activity generating sparks, open flames, or heat capable of igniting hydrocarbons.",
+    "sif_relevance": "Critical"
+  },
+  "confined space": {
+    "normalized": "enclosed restricted-entry vessel or pit",
+    "category": "Confined Space",
+    "definition": "Space not designed for continuous occupancy with restricted entry/exit and hazardous atmosphere risk.",
+    "sif_relevance": "Critical"
+  },
+  "barricading": {
+    "normalized": "exclusion zone physical barriers and warning tags",
+    "category": "Hazard Segregation",
+    "definition": "Physical hard barriers restricting unauthorized personnel access to hazard zones.",
+    "sif_relevance": "Medium"
+  },
+  "de-isolation": {
+    "normalized": "system re-energization and de-isolation",
+    "category": "Energy Isolation",
+    "definition": "Removal of locks/tags and restoration of power/pressure to equipment.",
+    "sif_relevance": "High"
+  },
+  "GGS": {
+    "normalized": "Group Gathering Station",
+    "category": "Production Facility",
+    "definition": "Upstream hydrocarbon gathering and primary separation facility.",
+    "sif_relevance": "Medium"
+  },
+  "roughneck": {
+    "normalized": "drill floor crew member",
+    "category": "Personnel",
+    "definition": "Worker operating heavy drilling tools, tongs, and pipe elevators on the rig floor.",
+    "sif_relevance": "Medium"
+  },
+  "roustabout": {
+    "normalized": "drilling/production general maintenance worker",
+    "category": "Personnel",
+    "definition": "General oilfield laborer assisting with crane rigging, cleaning, and equipment handling.",
+    "sif_relevance": "Medium"
+  },
+  "Christmas tree": {
+    "normalized": "surface production wellhead valve tree",
+    "category": "Well Control Barrier",
+    "definition": "Assembly of valves, spools, and fittings used for an oil or gas well.",
+    "sif_relevance": "Critical"
+  },
+  "kick": {
+    "normalized": "influx of formation fluids into wellbore",
+    "category": "Well Control Emergency",
+    "definition": "Uncontrolled entry of gas, oil, or water into drilling wellbore, precursor to blowout.",
+    "sif_relevance": "Critical"
+  },
+  "hammer union": {
+    "normalized": "high pressure flowline hammer union coupling",
+    "category": "Pressurized Piping",
+    "definition": "Heavy threaded connector on high-pressure treating lines and frac manifolds.",
+    "sif_relevance": "High"
+  }
+}

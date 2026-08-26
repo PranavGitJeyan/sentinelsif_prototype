@@ -1,0 +1,40 @@
+{
+  "model_name": "brazil_baseline",
+  "version": "1.0.0",
+  "dataset_ids": [
+    "brazil_proxy_v1"
+  ],
+  "model_type": "TF-IDF + Balanced Logistic Regression",
+  "hyperparameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 5000,
+    "C": 1.0,
+    "random_seed": 42
+  },
+  "metrics": {
+    "macro_f1": 0.6886,
+    "sif_recall": 0.5714,
+    "nonsif_precision": 0.7273,
+    "test_sample_size": 85,
+    "train_sample_size": 340,
+    "confusion_matrix": [
+      [
+        20,
+        15
+      ],
+      [
+        10,
+        40
+      ]
+    ],
+    "classes": [
+      "SIF-potential",
+      "Non-SIF-potential"
+    ]
+  },
+  "trained_at": "2026-08-26T08:48:26.789328+00:00",
+  "notes": "Trained on explicit datasets: ['brazil_proxy_v1']. Provenance preserved."
+}

@@ -1,0 +1,28 @@
+{
+  "dataset_id": "brazil_proxy_v1",
+  "dataset_name": "Industrial Safety & Health Analytics Proxy Database",
+  "company": "General industrial / source-reported",
+  "country": "Brazil",
+  "sector": "General industrial",
+  "source_url": "https://www.kaggle.com/datasets/ihmstefanini/industrial-safety-and-health-analytics-database",
+  "source_type": "real_public_proxy",
+  "source_license": "Public / Open Dataset",
+  "label_origin": "Source-reported Potential Accident Level (I-V)",
+  "version": "1.0.0",
+  "created_at": "2026-08-26T08:43:37.569294Z",
+  "row_count": 425,
+  "original_columns": [
+    "Unnamed: 0",
+    "Data",
+    "Countries",
+    "Local",
+    "Industry Sector",
+    "Accident Level",
+    "Potential Accident Level",
+    "Genre",
+    "Employee or Third Party",
+    "Critical Risk",
+    "Description"
+  ],
+  "notes": "Public Brazilian industrial safety proxy dataset. Not Oil India Limited data. Used strictly as an unadapted industrial baseline."
+}

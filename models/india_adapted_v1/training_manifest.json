@@ -1,0 +1,40 @@
+{
+  "model_name": "india_adapted",
+  "version": "1.0.0",
+  "dataset_ids": [
+    "synthetic_oil_gas_v1"
+  ],
+  "model_type": "TF-IDF + Balanced Logistic Regression",
+  "hyperparameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 5000,
+    "C": 1.0,
+    "random_seed": 42
+  },
+  "metrics": {
+    "macro_f1": 0.4,
+    "sif_recall": 1.0,
+    "nonsif_precision": 0.0,
+    "test_sample_size": 3,
+    "train_sample_size": 9,
+    "confusion_matrix": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "classes": [
+      "SIF-potential",
+      "Non-SIF-potential"
+    ]
+  },
+  "trained_at": "2026-08-26T08:48:26.904478+00:00",
+  "notes": "Trained on explicit datasets: ['synthetic_oil_gas_v1']. Provenance preserved."
+}
