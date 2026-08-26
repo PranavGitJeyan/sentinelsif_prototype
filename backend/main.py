@@ -1,4 +1,6 @@
 import os
+import sys
+from pathlib import Path
 from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request, status
 from fastapi.middleware.cors import CORSMiddleware
@@ -7,11 +9,25 @@ from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.util import get_remote_address
 from slowapi.errors import RateLimitExceeded
 
-from backend.database import init_db, AsyncSessionLocal
-from backend.routes.auth_routes import router as auth_router
-from backend.routes.report_routes import router as report_router
-from backend.routes.dashboard_routes import router as dashboard_router
-from backend.routes.model_routes import router as model_router
+# Add current and parent directory to sys.path for seamless local and deployment execution
+BACKEND_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_ROOT = os.path.dirname(BACKEND_DIR)
+for p in [BACKEND_DIR, PROJECT_ROOT]:
+    if p not in sys.path:
+        sys.path.insert(0, p)
+
+try:
+    from database import init_db, AsyncSessionLocal
+    from routes.auth_routes import router as auth_router
+    from routes.report_routes import router as report_router
+    from routes.dashboard_routes import router as dashboard_router
+    from routes.model_routes import router as model_router
+except ImportError:
+    from backend.database import init_db, AsyncSessionLocal
+    from backend.routes.auth_routes import router as auth_router
+    from backend.routes.report_routes import router as report_router
+    from backend.routes.dashboard_routes import router as dashboard_router
+    from backend.routes.model_routes import router as model_router
 
 # SlowAPI Rate Limiter
 limiter = Limiter(key_func=get_remote_address, default_limits=["120/minute"])
@@ -21,7 +37,10 @@ async def lifespan(app: FastAPI):
     # Startup: initialize database tables
     await init_db()
     # Pre-seed baseline model if not present
-    from backend.bootstrap_admin import seed_initial_state
+    try:
+        from bootstrap_admin import seed_initial_state
+    except ImportError:
+        from backend.bootstrap_admin import seed_initial_state
     async with AsyncSessionLocal() as session:
         await seed_initial_state(session)
     yield
