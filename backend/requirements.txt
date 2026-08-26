@@ -1,7 +1,7 @@
 fastapi
 uvicorn
 google-generativeai
+slowapi
 pydantic
-reportlab
 python-multipart
 requests
