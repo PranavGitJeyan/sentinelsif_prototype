@@ -63,11 +63,11 @@ export const Navbar: React.FC<Props> = ({ currentView, onNavigate, onOpenDemo })
 
   return (
     <header className="sticky top-0 z-40 bg-industrial-900/95 backdrop-blur border-b border-industrial-800">
-      {/* Top Problem Statement Banner */}
+      {/* Top Header Banner */}
       <div className="bg-industrial-950 px-4 py-1 border-b border-industrial-800/80 flex items-center justify-between text-xs text-slate-400">
         <div className="flex items-center gap-2">
           <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-          <span className="font-semibold text-slate-300">Oil India Limited • Smart India Hackathon PS 165</span>
+          <span className="font-semibold text-slate-300">Oil India Limited</span>
           <span className="text-slate-500">|</span>
           <span className="text-slate-400 hidden sm:inline">AI/NLP SIF Precursor Detection Engine</span>
         </div>

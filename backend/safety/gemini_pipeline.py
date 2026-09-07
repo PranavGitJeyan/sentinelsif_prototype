@@ -97,7 +97,7 @@ class SafetyReportExtraction(BaseModel):
         for e in InternalClassification:
             if v_clean == e.value:
                 return v_clean
-        return "Review"
+        raise ValueError(f"Invalid internal_classification: '{v}'. Must be SIF, Non-SIF, or Review.")
 
     @field_validator("confidence", mode="before")
     @classmethod
@@ -190,7 +190,7 @@ class SafetyReportExtraction(BaseModel):
         return str(v).strip()
 
 
-SYSTEM_SAFETY_PROMPT = """You are SentinelSIF, an expert industrial safety and HSE decision-support AI for Oil India Limited (Problem Statement 165).
+SYSTEM_SAFETY_PROMPT = """You are SentinelSIF, an expert industrial safety and HSE decision-support AI for Oil India Limited.
 Your mission is to classify incident, unsafe act, unsafe condition, and near-miss reports conservatively for Serious Injury and Fatality (SIF) precursors.
 
 SAFETY & EXTRACTION POLICY:

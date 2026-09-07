@@ -1,6 +1,6 @@
 # SentinelSIF: AI/NLP Safety Precursor Intelligence System
 
-> **Oil India Limited — Smart India Hackathon Problem Statement 165**  
+> **Oil India Limited — Enterprise HSE Decision Support Platform**  
 > *"AI/NLP Engine to Detect Serious Injury & Fatality (SIF) Precursors in OIL’s Unsafe-Act/Unsafe-Condition and Near-Miss Reports."*
 
 ---
@@ -81,9 +81,9 @@ In strict adherence to ethical AI engineering standards, **SentinelSIF** enforce
 
 ---
 
-## 🎯 6 Challenge-Specified IOGP Life-Saving Rules
+## 🎯 6 Core Enterprise IOGP Life-Saving Rules
 
-The system restricts hazard mapping strictly to the 6 rules specified in Problem Statement 165:
+The system restricts hazard mapping strictly to the 6 core enterprise IOGP Life-Saving Rules:
 
 | IOGP Life-Saving Rule | Primary Oilfield Application | Critical Barrier / Trigger |
 | :--- | :--- | :--- |
@@ -207,4 +207,4 @@ python -m pytest tests/ -v
 ---
 
 ## 📄 License
-Developed for the **Smart India Hackathon (SIH)** — Problem Statement 165 (Oil India Limited).
+Developed for **Oil India Limited (OIL)** — Enterprise HSE Safety Decision Support System.

@@ -1,6 +1,6 @@
 -- ============================================================================
 -- SentinelSIF Supabase / PostgreSQL Production Schema & pgvector Migration
--- Smart India Hackathon Problem Statement 165 - Oil India Limited
+-- Oil India Limited — Enterprise HSE Decision Support Platform
 -- ============================================================================
 
 -- 1. Enable Required PostgreSQL Extensions

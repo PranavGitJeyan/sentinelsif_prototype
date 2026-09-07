@@ -66,7 +66,7 @@ india_metadata = {
     "created_at": datetime.utcnow().isoformat() + "Z",
     "row_count": 0,
     "original_columns": [],
-    "notes": "No proprietary Oil India Limited incident dataset has been supplied locally. In accordance with SIH Problem Statement 165 safety and data honesty rules, no real records are fabricated under this directory."
+    "notes": "No proprietary Oil India Limited incident dataset has been supplied locally. In accordance with safety and data honesty rules, no real records are fabricated under this directory."
 }
 with open(os.path.join(india_dir, "metadata.json"), "w", encoding="utf-8") as f:
     json.dump(india_metadata, f, indent=2)
@@ -231,7 +231,7 @@ synthetic_metadata = {
     "company": "Oil India Limited context",
     "country": "India",
     "sector": "Oil and Gas",
-    "source_url": "Hand-crafted for Smart India Hackathon PS 165",
+    "source_url": "Hand-crafted synthetic domain benchmark",
     "source_type": "synthetic",
     "source_license": "CC-BY-4.0",
     "label_origin": "HSE Domain Expert & EEI SIF Rubric Aligned",

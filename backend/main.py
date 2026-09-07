@@ -48,7 +48,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title="SentinelSIF API - SIF Precursor Detection Engine",
-    description="Enterprise HSE Decision Support Platform for Oil India Limited (SIH PS 165)",
+    description="Enterprise HSE Decision Support Platform for Oil India Limited",
     version="1.0.0",
     lifespan=lifespan
 )

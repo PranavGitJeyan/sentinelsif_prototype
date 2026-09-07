@@ -225,7 +225,6 @@ export const DashboardView: React.FC<Props> = ({ onSelectReport, onNavigateSubmi
             <div>
               <h2 className="text-sm font-bold text-white flex items-center gap-2">
                 <span>Distribution by 6 IOGP Life-Saving Rules</span>
-                <span className="text-[10px] font-mono bg-industrial-800 text-slate-400 px-2 py-0.5 rounded">SIH PS 165</span>
               </h2>
               <p className="text-[11px] text-slate-400">Classified using verbatim causal evidence</p>
             </div>

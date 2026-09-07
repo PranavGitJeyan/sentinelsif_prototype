@@ -74,7 +74,7 @@ export const LoginView: React.FC = () => {
           SENTINEL<span className="text-amber-400">SIF</span>
         </h2>
         <p className="mt-1 text-center text-xs text-slate-400">
-          Oil India Limited • SIH Problem Statement 165
+          Oil India Limited
         </p>
         <p className="text-center text-[11px] text-slate-500">
           SIF Precursor Detection & Life-Saving Rules Engine
@@ -199,7 +199,7 @@ export const LoginView: React.FC = () => {
           <div className="mt-6 pt-6 border-t border-industrial-800">
             <div className="flex items-center gap-1.5 mb-3 text-[11px] font-semibold text-purple-400">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Judge & Evaluator 1-Click Access</span>
+              <span>Quick Demo 1-Click Access</span>
             </div>
             <div className="grid grid-cols-2 gap-2">
               <button

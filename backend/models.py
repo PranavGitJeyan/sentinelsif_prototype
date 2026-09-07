@@ -167,4 +167,4 @@ class AuditEvent(Base):
     resource_type = Column(String(100), nullable=False)
     resource_id = Column(String(100), nullable=True)
     details_json = Column(Text, default="{}", nullable=False)
-    timestamp = Column(DateTime, default=utc_now, nullable=False)
+    created_at = Column(DateTime, default=utc_now, nullable=False)

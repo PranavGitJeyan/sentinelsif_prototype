@@ -66,10 +66,7 @@ export const DemoModeModal: React.FC<Props> = ({ isOpen, onClose, onSelectScenar
             </div>
             <div>
               <h2 className="text-base font-bold text-white flex items-center gap-2">
-                <span>Evaluator & Judge Demonstration Suite</span>
-                <span className="text-[10px] font-mono bg-purple-950 text-purple-300 border border-purple-500/40 px-2 py-0.5 rounded">
-                  SIH PS 165
-                </span>
+                <span>HSE Incident Demonstration Suite</span>
               </h2>
               <p className="text-xs text-slate-400">
                 1-Click loading of realistic Indian oilfield scenarios across key high-hazard categories.
